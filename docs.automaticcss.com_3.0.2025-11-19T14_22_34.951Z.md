@@ -1,0 +1,252 @@
+[Skip to main content](https://docs.automaticcss.com/3.0#__docusaurus_skipToContent_fallback)
+
+[![ACSS Logo](https://docs.automaticcss.com/img/acss-logo-dark.svg)\\
+**AutomaticCSS**](https://docs.automaticcss.com/) [Documentation](https://docs.automaticcss.com/3.0/accessibility/clickable-parent) [Purchase](https://automaticcss.com/pricing)
+
+[3.x](https://docs.automaticcss.com/3.0)
+
+- [4.x](https://docs.automaticcss.com/)
+- [3.x](https://docs.automaticcss.com/3.0)
+
+Search````
+
+- [Welcome to Automatic.css](https://docs.automaticcss.com/3.0)
+- [Accessibility](https://docs.automaticcss.com/3.0#)
+
+- [Backgrounds](https://docs.automaticcss.com/3.0#)
+
+- [Borders & Dividers](https://docs.automaticcss.com/3.0#)
+
+- [Builder Configuration](https://docs.automaticcss.com/3.0#)
+
+- [Buttons & Links](https://docs.automaticcss.com/3.0#)
+
+- [Cards](https://docs.automaticcss.com/3.0#)
+
+- [Colors](https://docs.automaticcss.com/3.0#)
+
+- [Columns](https://docs.automaticcss.com/3.0#)
+
+- [Dimension](https://docs.automaticcss.com/3.0#)
+
+- [Display & Visibility](https://docs.automaticcss.com/3.0#)
+
+- [Elements](https://docs.automaticcss.com/3.0#)
+
+- [Flexbox](https://docs.automaticcss.com/3.0#)
+
+- [Forms](https://docs.automaticcss.com/3.0#)
+
+- [Functions](https://docs.automaticcss.com/3.0#)
+
+- [Fundamentals](https://docs.automaticcss.com/3.0#)
+
+- [Grids](https://docs.automaticcss.com/3.0#)
+
+- [Icons](https://docs.automaticcss.com/3.0#)
+
+- [Layout](https://docs.automaticcss.com/3.0#)
+
+- [Masks](https://docs.automaticcss.com/3.0#)
+
+- [Mixins](https://docs.automaticcss.com/3.0#)
+
+- [Overlays](https://docs.automaticcss.com/3.0#)
+
+- [Position & Z-index](https://docs.automaticcss.com/3.0#)
+
+- [Recipes](https://docs.automaticcss.com/3.0/recipes)
+
+- [Setup](https://docs.automaticcss.com/3.0#)
+
+- [Shadow & Filters](https://docs.automaticcss.com/3.0#)
+
+- [Spacing](https://docs.automaticcss.com/3.0#)
+
+- [Textures & Overlays](https://docs.automaticcss.com/3.0/textures-overlays)
+- [Typography](https://docs.automaticcss.com/3.0#)
+
+- [Workflow enhancements](https://docs.automaticcss.com/3.0#)
+
+
+- [Home page](https://docs.automaticcss.com/)
+- Welcome to Automatic.css
+
+Version: 3.x
+
+On this page
+
+# Welcome to Automatic.css
+
+Automatic.css (ACSS) is consistently voted the **#1 framework for WordPress page builders** because it combines innovative features, True Builder Integration™, best practices, unparalleled support, and education. It revolutionizes how you build websites with page builders, empowering developers and designers to create beautiful, consistent, and maintainable websites at unprecedented speed while maintaining complete control over their code.
+
+When you choose ACSS, you're not just buying a CSS framework. You're buying true vision, an ecosystem, a vibrant community, a learning environment for web design best practices, unmatched support, and a brand new workflow that transforms how you work.
+
+## What Makes Automatic.css Different [​](https://docs.automaticcss.com/3.0\#what-makes-automaticcss-different "Direct link to What Makes Automatic.css Different")
+
+Most CSS frameworks try to do too much, lack flexibility, create limitations, and aren't designed for page builders. Automatic.css is different—it was designed from the ground up as a next-generation framework specifically for WordPress and page builder environments.
+
+ACSS has all the typical benefits of a framework plus numerous additional benefits, with none of the downsides.
+
+**Industry-Leading Innovations:**
+
+Automatic.css pioneered numerous features that have become essential to modern WordPress development:
+
+- UI dashboard for effortless framework customization with live preview & hot reload
+- Automatic shade generation for colors
+- Fluid responsive spacing and typography using mathematical scales
+- Auto grids and intelligent layout systems
+- Comprehensive accessibility features (focus styling, clickable parent, etc.)
+- Variable partials and logical properties
+- Header height offsets and smart spacing
+- Contextual spacing and auto spacing
+- Automatic color relationships and contextual colors
+- Icon, Card, Border, Divider, and Texture frameworks
+- Single-class form styling
+- Auto-BEM methodology
+- SCSS mixins and recipes for complex patterns
+- Right-click contextual menus with live class preview
+- And many more...
+
+**Core Principles:**
+
+- **No Sacrificing Creativity** – Most frameworks are too rigid and limiting. ACSS gives you complete freedom—there's no custom layout or feature you can't build and no design you can't match.
+- **Balanced Approach** – ACSS doesn't do too little or too much. It's easy to learn and strikes the perfect balance between helping you and staying out of your way.
+- **Speed AND Maintainability** – Build sites fast while maintaining unprecedented maintainability. ACSS ensures your sites are the most scalable and maintainable you've ever built.
+- **Powerful Yet Lightweight** – Switch between full utility framework, ultra-minimal variable framework, or any combination. Easily disable features you don't need for zero bloat.
+- **True Builder Integration™** – Works seamlessly across every layer of WordPress (FSE, Gutenberg, and third-party page builders) without upsells or add-ons.
+- **Education & Excellence** – The average ACSS user improves their workflow and web design skills by multiple levels within months thanks to our culture of education, excellence, and support.
+
+## Who Automatic.css Is For [​](https://docs.automaticcss.com/3.0\#who-automaticcss-is-for "Direct link to Who Automatic.css Is For")
+
+Automatic.css is built for freelancers, agencies, and developers who want to experience:
+
+- **No Decision Fatigue** – Start building your site in minutes with minimal setup. Then breeze through page building with simple classes and tokens for common styles.
+- **Effortless Design Consistency** – Achieving and maintaining perfect consistency with colors, shades, spacing, and typography across an entire site has never been easier.
+- **Automatic Mobile Optimization** – ACSS removes 60-90% of the work required to get your websites looking fantastic on mobile devices. It's a dream for responsive development.
+- **Maintainability & Scalability** – Build the most scalable and maintainable sites you've ever built. You can even re-theme an entire site in seconds after it's launched.
+- **Limitless Flexibility** – Unlike rigid utility frameworks, ACSS was the first to offer total flexibility across every important area of the system.
+- **Best Practices, Support & Education** – Access an unparalleled level of support, education, and training, while learning industry-wide best practices.
+
+**Automatic.css is also perfect for beginners** who want to build professional websites while learning proper web development practices. The framework respects CSS fundamentals and teaches you modern best practices rather than locking you into proprietary systems.
+
+## Why Developers Choose ACSS [​](https://docs.automaticcss.com/3.0\#why-developers-choose-acss "Direct link to Why Developers Choose ACSS")
+
+Ask about ACSS in any page builder community, and you'll likely see dozens of recommendations for Automatic.css. The reason? ACSS delivers where other frameworks fall short:
+
+- 😍 **Vibrant Community** – Join thousands of developers in an active, supportive community
+- 🎯 **Unbeatable Support** – Get help when you need it with industry-leading customer support
+- 🚀 **Innovative Features** – Stay ahead with continuous innovation and feature development
+- 📚 **Education & Training** – Access comprehensive learning resources, courses, and documentation
+- 🎨 **Frames Ecosystem** – Leverage the most advanced design kit for WordPress
+- ⚡ **Frequent Updates** – Regular improvements, new features, and performance enhancements
+- 🔧 **Fast Bug Fixes** – Issues are addressed quickly and efficiently
+
+## Getting Started [​](https://docs.automaticcss.com/3.0\#getting-started "Direct link to Getting Started")
+
+Ready to transform your workflow? Start with these essential guides:
+
+1. **[How to Install ACSS](https://docs.automaticcss.com/3.0/setup/how-to-install-acss)** – Get Automatic.css installed and activated
+2. **[Website Width & Breakpoints](https://docs.automaticcss.com/3.0/setup/website-width-breakpoints)** – Configure your site's foundational dimensions
+3. **[Utility Classes: What & Why](https://docs.automaticcss.com/3.0/fundamentals/utility-classes-what-why)** – Understand the core concept behind ACSS
+4. **[Variables: The Real Power of ACSS](https://docs.automaticcss.com/3.0/fundamentals/variables)** – Learn how to leverage the variable system
+5. **[T-Shirt Sizes for Enhanced Simplicity](https://docs.automaticcss.com/3.0/fundamentals/t-shirt-sizes-for-enhanced-simplicity)** – Master the intuitive sizing system
+
+## Core Features [​](https://docs.automaticcss.com/3.0\#core-features "Direct link to Core Features")
+
+### Design System [​](https://docs.automaticcss.com/3.0\#design-system "Direct link to Design System")
+
+- **[Color System](https://docs.automaticcss.com/3.0/colors/palette-setup)** – Automatic color relationships, dark mode support, and semantic colors
+- **[Spacing System](https://docs.automaticcss.com/spacing/spacing-system)** – Consistent spacing with t-shirt sizing (XS, S, M, L, XL, etc.)
+- **[Typography](https://docs.automaticcss.com/typography/fluid-responsive-typography)** – Fluid, responsive type scaling with automatic hierarchy
+
+### Layout & Structure [​](https://docs.automaticcss.com/3.0\#layout--structure "Direct link to Layout & Structure")
+
+- **[Grid System](https://docs.automaticcss.com/grids/grid-system)** – Powerful CSS Grid utilities for any layout
+- **[Flexbox](https://docs.automaticcss.com/3.0/flexbox/flexbox-classes)** – Complete flexbox toolkit with intuitive class names
+- **[Responsive Development](https://docs.automaticcss.com/3.0/dimension/breakout-classes)** – Mobile-first utilities with breakpoint modifiers
+
+### Components & Elements [​](https://docs.automaticcss.com/3.0\#components--elements "Direct link to Components & Elements")
+
+- **[Buttons](https://docs.automaticcss.com/3.0/buttons-links/buttons)** – Flexible button system with automatic styling
+- **[Cards](https://docs.automaticcss.com/3.0/cards/card-framework)** – Semantic card framework for content containers
+- **[Forms](https://docs.automaticcss.com/3.0/forms/form-styling-basics)** – Automatic form styling that just works
+
+### Advanced Workflows [​](https://docs.automaticcss.com/3.0\#advanced-workflows "Direct link to Advanced Workflows")
+
+- **[Pro Mode](https://docs.automaticcss.com/3.0/setup/pro-mode)** – Disable utilities you don't need for a lightweight framework
+- **[Mixins](https://docs.automaticcss.com/mixins/acss-mixins)** – Reusable CSS patterns for custom classes
+- **[Recipes](https://docs.automaticcss.com/recipes/advanced-grid-techniques)** – Real-world solutions to common design challenges
+
+## Quality of Life Features [​](https://docs.automaticcss.com/3.0\#quality-of-life-features "Direct link to Quality of Life Features")
+
+ACSS is committed to solving common challenges that real web designers face daily. These unique features set ACSS apart:
+
+- **Automatic Offsets** – One-click fixes for overlay headers, sticky headers, sticky elements, and scroll-to-hash link spacing issues
+- **String Expansion** – Never write `var()` or `calc()` again. ACSS auto-expands `--variable` to `var(--variable)` and `1 + 1` to `calc(1 + 1)`
+- **Smart Content Spacing** – Intelligent spacing for perfect gaps between headings, paragraphs, buttons, links, and lists
+- **Advanced Focus Styling** – Choose between outline or box-shadow focus styles, customize colors, and apply with simple utility classes
+- **Clickable Parent** – Make entire card areas clickable while maintaining accessibility—accomplished with a single utility class
+- **Automatic REM Conversion** – Use pixel values followed by "ctr" and ACSS converts them to proper REM units automatically
+- **Automatic Text Balancing** – Say goodbye to orphans with automatic heading and paragraph text balancing
+- **Right-Click Contextual Menus** – See available classes and variables with live preview directly in your page builder
+- **Cheat Sheet Integration** – Quickly reference any utility class or variable without leaving your workflow
+
+## The Frames Ecosystem [​](https://docs.automaticcss.com/3.0\#the-frames-ecosystem "Direct link to The Frames Ecosystem")
+
+[Frames](https://frames.automaticcss.com/) is the only well-coded, accessible, and unopinionated design kit for WordPress. It's a real-time wireframing tool, design-ready development system, and accessible component library that empowers you to build beautiful custom websites in half the time with zero limits on your creativity.
+
+## Supported Page Builders [​](https://docs.automaticcss.com/3.0\#supported-page-builders "Direct link to Supported Page Builders")
+
+Automatic.css works seamlessly with all major WordPress page builders:
+
+- [Etch](https://etchwp.com/) – The unified visual development environment for WordPress
+- [Oxygen Builder](https://oxygenbuilder.com/)
+- [Bricks Builder](https://bricksbuilder.io/)
+- [Breakdance](https://breakdance.com/)
+- [Cwicly](https://cwicly.com/)
+- [GeneratePress](https://generatepress.com/) \+ GenerateBlocks
+- [Gutenberg](https://wordpress.org/gutenberg/) (WordPress Block Editor)
+- And more!
+
+## Need Help? [​](https://docs.automaticcss.com/3.0\#need-help "Direct link to Need Help?")
+
+This documentation covers everything from basic concepts to advanced workflows. Use the search function or browse the sidebar to find specific topics.
+
+### Learning Resources [​](https://docs.automaticcss.com/3.0\#learning-resources "Direct link to Learning Resources")
+
+- **[ACSS 101 Free Course](https://youtube.com/playlist?list=PL72Ci-T5YC93yut2z1NZBVY1pBYy2osB8)** – Comprehensive video course on YouTube to get you started
+- **[Automatic.css Cheat Sheet](https://automaticcss.com/cheat-sheet/)** – Quick reference for any utility class or variable
+- **[YouTube Channel](https://youtube.com/@AutomaticCSS)** – Regular tutorials, tips, and feature walkthroughs
+- **[Community Forum](https://community.automaticcss.com/)** – Get help from the team and other ACSS users
+- **[Blog & Articles](https://automaticcss.com/blog/)** – In-depth articles on best practices and techniques
+
+### Additional Resources [​](https://docs.automaticcss.com/3.0\#additional-resources "Direct link to Additional Resources")
+
+- **[Manifesto](https://automaticcss.com/manifesto/)** – Learn about the vision and philosophy behind ACSS
+- **[Roadmap](https://automaticcss.com/roadmap/)** – See what's coming next
+- **[Changelog](https://automaticcss.com/changelog/)** – Stay up to date with new features and improvements
+
+Last updated on **Nov 17, 2025**
+
+[Next\\
+\\
+Clickable Parent](https://docs.automaticcss.com/3.0/accessibility/clickable-parent)
+
+- [What Makes Automatic.css Different](https://docs.automaticcss.com/3.0#what-makes-automaticcss-different)
+- [Who Automatic.css Is For](https://docs.automaticcss.com/3.0#who-automaticcss-is-for)
+- [Why Developers Choose ACSS](https://docs.automaticcss.com/3.0#why-developers-choose-acss)
+- [Getting Started](https://docs.automaticcss.com/3.0#getting-started)
+- [Core Features](https://docs.automaticcss.com/3.0#core-features)
+  - [Design System](https://docs.automaticcss.com/3.0#design-system)
+  - [Layout & Structure](https://docs.automaticcss.com/3.0#layout--structure)
+  - [Components & Elements](https://docs.automaticcss.com/3.0#components--elements)
+  - [Advanced Workflows](https://docs.automaticcss.com/3.0#advanced-workflows)
+- [Quality of Life Features](https://docs.automaticcss.com/3.0#quality-of-life-features)
+- [The Frames Ecosystem](https://docs.automaticcss.com/3.0#the-frames-ecosystem)
+- [Supported Page Builders](https://docs.automaticcss.com/3.0#supported-page-builders)
+- [Need Help?](https://docs.automaticcss.com/3.0#need-help)
+  - [Learning Resources](https://docs.automaticcss.com/3.0#learning-resources)
+  - [Additional Resources](https://docs.automaticcss.com/3.0#additional-resources)
+
+Copyright © 2025 Digital Gravy. AutomaticCSS™ is a Trademark of Digital Gravy.

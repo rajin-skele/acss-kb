@@ -1,0 +1,159 @@
+[Skip to main content](https://docs.automaticcss.com/position-zindex/sticky-classes#__docusaurus_skipToContent_fallback)
+
+[![ACSS Logo](https://docs.automaticcss.com/img/acss-logo-dark.svg)\\
+**AutomaticCSS**](https://docs.automaticcss.com/) [Documentation](https://docs.automaticcss.com/accessibility/clickable-parent) [Purchase](https://automaticcss.com/pricing)
+
+[4.x](https://docs.automaticcss.com/position-zindex/sticky-classes)
+
+- [4.x](https://docs.automaticcss.com/position-zindex/sticky-classes)
+- [3.x](https://docs.automaticcss.com/3.0/position-zindex/sticky-classes)
+
+Search````
+
+- [Welcome](https://docs.automaticcss.com/)
+- [Getting Started](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Accessibility](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Backgrounds](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Borders & Dividers](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Builder Configuration](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Buttons & Links](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Cards](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Colors](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Columns](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Dimension](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Display & Visibility](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Elements](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Flexbox](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Forms](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Functions](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Fundamentals](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Grids](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Icons](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Layout](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Masks](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Mixins](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Overlays](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Position & Z-index](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+  - [Position Classes](https://docs.automaticcss.com/position-zindex/position-classes)
+  - [Sticky Classes](https://docs.automaticcss.com/position-zindex/sticky-classes)
+  - [Z-Index Classes](https://docs.automaticcss.com/position-zindex/z-index-classes)
+- [Recipes](https://docs.automaticcss.com/recipes)
+
+- [Shadow & Filters](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Spacing](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Textures & Overlays](https://docs.automaticcss.com/textures-overlays)
+- [Typography](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+- [Workflow enhancements](https://docs.automaticcss.com/position-zindex/sticky-classes#)
+
+
+- [Home page](https://docs.automaticcss.com/)
+- Position & Z-index
+- Sticky Classes
+
+Version: 4.x
+
+On this page
+
+# Sticky Classes
+
+Sticky elements stick to the top of the browser window (with or without an offset) as the user scrolls down the page.
+
+Sticky elements differ from “fixed” position elements in that they’re statically positioned until they interact with the top of the browser window. They also will lose their stickiness when they reach the end of their parent container.
+
+You can make any element sticky in ACSS with a single class: `.sticky`
+
+After making an element sticky, you probably also want to control its offset. The offset is the gap between the top of the browser window and the top of the sticky element. The default offset in ACSS is “0,” which means the element will touch the top of the browser window if you don’t choose a different offset value.
+
+There are three ways to control sticky offset behavior in ACSS.
+
+## Automatic Sticky Offsets in Automatic.css [​](https://docs.automaticcss.com/position-zindex/sticky-classes\#automatic-sticky-offsets-in-automaticcss "Direct link to Automatic Sticky Offsets in Automatic.css")
+
+Automatic sticky offset is the best practice behavior in ACSS because it gives you global control over the offset value of all your sticky elements, which is usually the desired outcome. It also allows you to create sticky elements with one class instead of two.
+
+In the ACSS dashboard, click on “Additional Styling.” Scroll down until you see Sticky Settings and make sure you turn on “Offset Sticky Automatically.”
+
+![Sticky Styling](https://docs.automaticcss.com/assets/images/sticky-styling-e4174722e08037e37ac9f6c9526ec8e3.webp)
+
+Sticky Styling
+
+Next, find the Scroll Styling controls in the same tab. These controls are designed for “scroll to hashlink” functionality but also control automatic sticky offset values because scroll-to-hash and sticky functionality both need the same type of offset for best usability.
+
+Scroll Offsets Panel
+
+The value you put in the scroll offset box will be the offset for all your sticky elements. You can define an offset at each breakpoint to ensure your offsets are responsive.
+
+All you have to do is put the `.sticky` class on any element and your offset is automatically taken care of. You can adjust the offset value anytime, and all your sticky elements will update accordingly.
+
+## Manual Sticky Offsets With Utility Classes [​](https://docs.automaticcss.com/position-zindex/sticky-classes\#manual-sticky-offsets-with-utility-classes "Direct link to Manual Sticky Offsets With Utility Classes")
+
+If you don’t use automatic offsets as detailed above, you’ll want to use the sticky offset modifier classes on your sticky elements.
+
+There are three modifier classes to choose from:
+
+- `sticky-top--s`
+- `sticky-top--m`
+- `sticky-top--l`
+
+They’re called “sticky-top” because, with sticky elements, you must define a “top” value (the space away from the top of the viewport). The extensions stand for “small,” “medium,” and “large.”
+
+These three modifier classes are customizable from the Sticky Settings panel in “Additional Styling.” Just open the Sticky Styling panel in Additional Styling.
+
+Sticky Styling Panel
+
+By default, these values are expressed as percentages, but you can use any valid CSS measurement unit.
+
+Note: You can still use these when “Offset Sticky Elements Automatically” is turned on. They’ll override your automatic offset value, giving you one-off control of certain sticky elements.
+
+## Manual Sticky Offsets With Custom Classes or ID Styling [​](https://docs.automaticcss.com/position-zindex/sticky-classes\#manual-sticky-offsets-with-custom-classes-or-id-styling "Direct link to Manual Sticky Offsets With Custom Classes or ID Styling")
+
+You can make your own sticky offset class or change the offset of any element at the ID level. Once you’ve added the .sticky class to an element, manually set its “top” value in the page builder or with custom CSS.
+
+```css
+#element {
+    top: 3em;
+}
+```
+
+Remember that while this is possible, it’s probably not practical.
+
+If you style an element with a custom class, then you should probably just add the sticky behavior yourself.
+
+Last updated on **Nov 17, 2025**
+
+[Previous\\
+\\
+Position Classes](https://docs.automaticcss.com/position-zindex/position-classes) [Next\\
+\\
+Z-Index Classes](https://docs.automaticcss.com/position-zindex/z-index-classes)
+
+- [Automatic Sticky Offsets in Automatic.css](https://docs.automaticcss.com/position-zindex/sticky-classes#automatic-sticky-offsets-in-automaticcss)
+- [Manual Sticky Offsets With Utility Classes](https://docs.automaticcss.com/position-zindex/sticky-classes#manual-sticky-offsets-with-utility-classes)
+- [Manual Sticky Offsets With Custom Classes or ID Styling](https://docs.automaticcss.com/position-zindex/sticky-classes#manual-sticky-offsets-with-custom-classes-or-id-styling)
+
+Copyright © 2025 Digital Gravy. AutomaticCSS™ is a Trademark of Digital Gravy.

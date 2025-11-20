@@ -1,0 +1,130 @@
+[Skip to main content](https://docs.automaticcss.com/columns/masonry-layouts#__docusaurus_skipToContent_fallback)
+
+[![ACSS Logo](https://docs.automaticcss.com/img/acss-logo-dark.svg)\\
+**AutomaticCSS**](https://docs.automaticcss.com/) [Documentation](https://docs.automaticcss.com/accessibility/clickable-parent) [Purchase](https://automaticcss.com/pricing)
+
+[4.x](https://docs.automaticcss.com/columns/masonry-layouts)
+
+- [4.x](https://docs.automaticcss.com/columns/masonry-layouts)
+- [3.x](https://docs.automaticcss.com/3.0/columns/masonry-layouts)
+
+Search````
+
+- [Welcome](https://docs.automaticcss.com/)
+- [Getting Started](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Accessibility](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Backgrounds](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Borders & Dividers](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Builder Configuration](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Buttons & Links](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Cards](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Colors](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Columns](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+  - [CSS Columns](https://docs.automaticcss.com/columns/css-columns)
+  - [Masonry Layouts](https://docs.automaticcss.com/columns/masonry-layouts)
+- [Dimension](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Display & Visibility](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Elements](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Flexbox](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Forms](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Functions](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Fundamentals](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Grids](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Icons](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Layout](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Masks](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Mixins](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Overlays](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Position & Z-index](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Recipes](https://docs.automaticcss.com/recipes)
+
+- [Shadow & Filters](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Spacing](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Textures & Overlays](https://docs.automaticcss.com/textures-overlays)
+- [Typography](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+- [Workflow enhancements](https://docs.automaticcss.com/columns/masonry-layouts#)
+
+
+- [Home page](https://docs.automaticcss.com/)
+- Columns
+- Masonry Layouts
+
+Version: 4.x
+
+On this page
+
+# Masonry Layouts
+
+![Masonry Layout Example](https://docs.automaticcss.com/assets/images/masonry-layout-d7483d390fb0af9d82e1de889557db90.webp)
+
+As of **Automatic.css 2.8**, users can create Masonry layouts in seconds using ACSS Masonry utilities.
+
+It’s possible to create up to a 5-column masonry layout using the following utilities:
+
+- `.masonry--1`
+- `.masonry--2`
+- `.masonry--3`
+- `.masonry--4`
+- `.masonry--5`
+
+## Responsive Masonry Layouts [​](https://docs.automaticcss.com/columns/masonry-layouts\#responsive-masonry-layouts "Direct link to Responsive Masonry Layouts")
+
+There are two ways to create responsive masonry layouts in ACSS:
+
+### Method \#1: Automatically responsive masonry layouts [​](https://docs.automaticcss.com/columns/masonry-layouts\#method-1-automatically-responsive-masonry-layouts "Direct link to Method \#1: Automatically responsive masonry layouts")
+
+Masonry layouts in CSS are created with [CSS Columns](https://docs.automaticcss.com/columns/css-columns), which ACSS fully supports. So, you can use existing `.col-width--[size]` utilities to make your masonry layouts automatically responsive.
+
+### Method \#2: Manually responsive masonry layouts [​](https://docs.automaticcss.com/columns/masonry-layouts\#method-2-manually-responsive-masonry-layouts "Direct link to Method \#2: Manually responsive masonry layouts")
+
+You can also control the responsiveness of masonry layouts manually using masonry breakpoint classes, which use the standard breakpoint class convention: `.masonry--[breakpoint]-[columns]`.
+
+## Gaps in Masonry Layouts [​](https://docs.automaticcss.com/columns/masonry-layouts\#gaps-in-masonry-layouts "Direct link to Gaps in Masonry Layouts")
+
+CSS Columns support column gaps but not row gaps. But, you’re using ACSS so this isn’t an issue for you. We’ve designed Masonry layouts to be compatible with [existing gap utilities](https://docs.automaticcss.com/spacing/spacing-variables). We’ve also added new gap utilities for controlling column-gap and row-gap separately.
+
+## Ruled Masonry Layouts [​](https://docs.automaticcss.com/columns/masonry-layouts\#ruled-masonry-layouts "Direct link to Ruled Masonry Layouts")
+
+Since masonry layouts use CSS columns, ruled columns are supported by default using our existing columns utilities. You can control rule style, rule color, and rule width. Read the [Columns documentation](https://docs.automaticcss.com/columns/css-columns) for more details.
+
+Last updated on **Nov 17, 2025**
+
+[Previous\\
+\\
+CSS Columns](https://docs.automaticcss.com/columns/css-columns) [Next\\
+\\
+Object Fit Classes](https://docs.automaticcss.com/dimension/object-fit-classes)
+
+- [Responsive Masonry Layouts](https://docs.automaticcss.com/columns/masonry-layouts#responsive-masonry-layouts)
+  - [Method #1: Automatically responsive masonry layouts](https://docs.automaticcss.com/columns/masonry-layouts#method-1-automatically-responsive-masonry-layouts)
+  - [Method #2: Manually responsive masonry layouts](https://docs.automaticcss.com/columns/masonry-layouts#method-2-manually-responsive-masonry-layouts)
+- [Gaps in Masonry Layouts](https://docs.automaticcss.com/columns/masonry-layouts#gaps-in-masonry-layouts)
+- [Ruled Masonry Layouts](https://docs.automaticcss.com/columns/masonry-layouts#ruled-masonry-layouts)
+
+Copyright © 2025 Digital Gravy. AutomaticCSS™ is a Trademark of Digital Gravy.

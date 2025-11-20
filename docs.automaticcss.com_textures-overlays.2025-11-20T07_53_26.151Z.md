@@ -1,0 +1,186 @@
+[Skip to main content](https://docs.automaticcss.com/textures-overlays#__docusaurus_skipToContent_fallback)
+
+[![ACSS Logo](https://docs.automaticcss.com/img/acss-logo-dark.svg)\\
+**AutomaticCSS**](https://docs.automaticcss.com/) [Documentation](https://docs.automaticcss.com/accessibility/clickable-parent) [Purchase](https://automaticcss.com/pricing)
+
+[4.x](https://docs.automaticcss.com/textures-overlays)
+
+- [4.x](https://docs.automaticcss.com/textures-overlays)
+- [3.x](https://docs.automaticcss.com/3.0/textures-overlays)
+
+Search````
+
+- [Welcome](https://docs.automaticcss.com/)
+- [Getting Started](https://docs.automaticcss.com/textures-overlays#)
+
+- [Accessibility](https://docs.automaticcss.com/textures-overlays#)
+
+- [Backgrounds](https://docs.automaticcss.com/textures-overlays#)
+
+- [Borders & Dividers](https://docs.automaticcss.com/textures-overlays#)
+
+- [Builder Configuration](https://docs.automaticcss.com/textures-overlays#)
+
+- [Buttons & Links](https://docs.automaticcss.com/textures-overlays#)
+
+- [Cards](https://docs.automaticcss.com/textures-overlays#)
+
+- [Colors](https://docs.automaticcss.com/textures-overlays#)
+
+- [Columns](https://docs.automaticcss.com/textures-overlays#)
+
+- [Dimension](https://docs.automaticcss.com/textures-overlays#)
+
+- [Display & Visibility](https://docs.automaticcss.com/textures-overlays#)
+
+- [Elements](https://docs.automaticcss.com/textures-overlays#)
+
+- [Flexbox](https://docs.automaticcss.com/textures-overlays#)
+
+- [Forms](https://docs.automaticcss.com/textures-overlays#)
+
+- [Functions](https://docs.automaticcss.com/textures-overlays#)
+
+- [Fundamentals](https://docs.automaticcss.com/textures-overlays#)
+
+- [Grids](https://docs.automaticcss.com/textures-overlays#)
+
+- [Icons](https://docs.automaticcss.com/textures-overlays#)
+
+- [Layout](https://docs.automaticcss.com/textures-overlays#)
+
+- [Masks](https://docs.automaticcss.com/textures-overlays#)
+
+- [Mixins](https://docs.automaticcss.com/textures-overlays#)
+
+- [Overlays](https://docs.automaticcss.com/textures-overlays#)
+
+- [Position & Z-index](https://docs.automaticcss.com/textures-overlays#)
+
+- [Recipes](https://docs.automaticcss.com/recipes)
+
+- [Shadow & Filters](https://docs.automaticcss.com/textures-overlays#)
+
+- [Spacing](https://docs.automaticcss.com/textures-overlays#)
+
+- [Textures & Overlays](https://docs.automaticcss.com/textures-overlays)
+- [Typography](https://docs.automaticcss.com/textures-overlays#)
+
+- [Workflow enhancements](https://docs.automaticcss.com/textures-overlays#)
+
+
+- [Home page](https://docs.automaticcss.com/)
+- Textures & Overlays
+
+Version: 4.x
+
+On this page
+
+# Textures & Overlays
+
+Users can create custom textures and overlays in Automatic.css using a unique approach that allows for a texture to be used as a background, overlay, or both.
+
+![Textures &amp; Overlays Example](https://docs.automaticcss.com/assets/images/textures-overlays-df5c511d15ce0ca8076c662768a04bab.webp)
+
+## What are textures? [​](https://docs.automaticcss.com/textures-overlays\#what-are-textures "Direct link to What are textures?")
+
+Web designers are typically working with solid colors, or they’re working with image files and gradients for backgrounds and overlays. Often, it’s a mix of both.
+
+ACSS has provided tons of solid [background](https://docs.automaticcss.com/backgrounds/background-color-classes) and [overlay](https://docs.automaticcss.com/overlays/overlay-classes) options since inception, but you still need a way to define areas of “texture.” **In Automatic.css, a Texture is any background or overlay that requires a re-usable image file, repeating pattern, or gradient.**
+
+By creating a texture that’s available globally, you can easily apply your texture to select areas of your site using a simple utility class.
+
+## Activating Textures & Overlays [​](https://docs.automaticcss.com/textures-overlays\#activating-textures--overlays "Direct link to Activating Textures & Overlays")
+
+To create custom textures, you first need to activate the Textures & Overlays feature by navigating to Backgrounds & Text > Options > Textures & Overlays:
+
+Textures & Overlays Option
+
+Once you enable this option, a new “Textures & Overlays” accordion will appear above Options.
+
+## Creating Your First Texture [​](https://docs.automaticcss.com/textures-overlays\#creating-your-first-texture "Direct link to Creating Your First Texture")
+
+Textures & Overlays Panel
+
+The Textures & Overlays panel can be a bit intimidating at first glance. Don’t worry, though, it’s fairly easy to dial in the exact effect you’re going for.
+
+Here is an explanation of each property:
+
+- **Name:** (Optional) A custom name for your texture. This will generate extra utility classes: `.texture-[name]` and `.overlay-[name]`. By default, you’ll have `.texture-1` and `.overlay-1` and these options will always be available to you even if you opt for a custom name (assuming the overlay option is enabled on the texture for `.overlay-` classes).
+- **Background Color:** Background color is rarely seen when using textures and overlays unless your Texture Asset is transparent or the Texture Asset fails to load (background color is used as a fallback). Set this to generally match the color of your texture/effect.
+- **Texture Asset:** The file or gradient for your texture. And yes, this field supports compound assets. If your texture is file-based, using the raw, relative URL is recommended.
+- **Asset is URL:** If your asset is a url, enable this option. We’ll automatically wrap your asset in `url()`.
+- **Texture Overlay:** You can add a local overlay color or gradient to your texture, but it must be done with a `linear-gradient()` because we use a new border-image technique which doesn’t require pseudo elements. If you want a solid overlay, just make the two gradient values the same.
+- **Texture Size:** The dimensions of the asset. Accepts any valid [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) value.
+- **Texture Position:** The position of the texture within its box. Accepts keywords, static values, and relative values.
+- **Attachment:** Choose whether the texture should behave normally (`scroll`) or act as parallax (`fixed`).
+- **Repeat:** Choose to have your pattern `repeat` or `no-repeat`. Other repeat-related keywords are applicable as well.
+- **Color Relationship:** Textures are compatible with ACSS [auto color relationships](https://docs.automaticcss.com/colors/automatic-color-relationships), allowing you to sync foreground styles wherever your texture is used.
+- **Enable Overlay Class:** If you want to be able to use your texture as a pseudo-element overlay in addition to the background effect, enable this option.
+- **Additional Overlay Layer:** Your overlay can have an overlay! This uses the same border-image technique from above, so make sure you use a `linear-gradient()`.
+- **Blend Mode:** Set a blend mode for your overlay (optional).
+- **Overlay Opacity:** Set an opacity for your overlay.
+
+## Using Your Texture [​](https://docs.automaticcss.com/textures-overlays\#using-your-texture "Direct link to Using Your Texture")
+
+If you want to use your texture as a background effect, add the `.texture-[name/number]` utility class to any area you want to see your texture in the background.
+
+If you want to use your texture as an overlay effect, add the `.overlay-[name/number]` utility class to any areas you want to see your texture in overlay.
+
+Note: The .overlay- classes will also work on images as long as your image is wrapped in a `figure` or `picture` tag.
+
+## Tweaking Textures on The Fly (Texture Variables) [​](https://docs.automaticcss.com/textures-overlays\#tweaking-textures-on-the-fly-texture-variables "Direct link to Tweaking Textures on The Fly (Texture Variables)")
+
+Textures and Overlays use variables that can be overwritten at any time at the page level, template level, or box level. This allows you to start with your global texture while easily making any tweaks and adjustments in specific areas.
+
+Here are the target variables that can have new values assigned at any time. We recommend tweaking this with your own modifier classes (`.texture-[name]--[modifier]`) or at the ID level if it’s a true one-off tweak:
+
+### For Background Textures [​](https://docs.automaticcss.com/textures-overlays\#for-background-textures "Direct link to For Background Textures")
+
+- `--texture-background-color`
+- `--texture-asset`
+- `--texture-position`
+- `--texture-attachment`
+- `--texture-repeat`
+- `--texture-size`
+- `--texture-overlay`
+
+### For Overlay Textures [​](https://docs.automaticcss.com/textures-overlays\#for-overlay-textures "Direct link to For Overlay Textures")
+
+- `--overlay-background`
+- `--background-position`
+- `--texture-repeat`
+- `--texture-size`
+- `--texture-overlay` (the local overlay via `linear-gradient()`)
+- `--blend-mode`
+- `--overlay-opacity`
+
+## Quirks & Workarounds [​](https://docs.automaticcss.com/textures-overlays\#quirks--workarounds "Direct link to Quirks & Workarounds")
+
+As with everything in CSS, the techniques used to achieve one effect can create roadblocks for other effects. This is especially true with something as complex as background textures and overlays.
+
+As long as you know about the quirks, you can work around them. Here are some things to be aware of:
+
+1. If you are using the local overlay effect for Textures with the `.texture-` classes, you won’t be able to use the border property. This is because the local overlay uses `border-image` to accomplish the overlay (to avoid the use of pseudo elements and additional complexity). If you must be able to put borders on the same box as your texture, you need to make sure you’ve enabled the Overlay Mode option and configure your overlay to look exactly like your background texture. Overlay mode uses a pseudo element and will free up the border property on your original box.
+2. For overlays, if the element you’re wanting to add an overlay to already uses pseudo elements for something else, you won’t be able to add your overlay effect (or it’ll replace the existing pseudo element). This is because elements can only have a single `::before` and a single `::after`. You can get around this by adding an additional wrapper to your structure, will give you two additional pseudo elements.
+
+Textures & Overlays is a very powerful feature in Automatic.css and is implemented in a uniquely exceptional way that allows for textures to be used as either backgrounds or overlays while mapping to auto color relationships. No other framework in existence has the feature. Enjoy.
+
+Last updated on **Nov 17, 2025**
+
+[Previous\\
+\\
+Standard Spacing Setup](https://docs.automaticcss.com/spacing/standard-spacing-setup) [Next\\
+\\
+Default Typography Styling](https://docs.automaticcss.com/typography/default-typography-styling)
+
+- [What are textures?](https://docs.automaticcss.com/textures-overlays#what-are-textures)
+- [Activating Textures & Overlays](https://docs.automaticcss.com/textures-overlays#activating-textures--overlays)
+- [Creating Your First Texture](https://docs.automaticcss.com/textures-overlays#creating-your-first-texture)
+- [Using Your Texture](https://docs.automaticcss.com/textures-overlays#using-your-texture)
+- [Tweaking Textures on The Fly (Texture Variables)](https://docs.automaticcss.com/textures-overlays#tweaking-textures-on-the-fly-texture-variables)
+  - [For Background Textures](https://docs.automaticcss.com/textures-overlays#for-background-textures)
+  - [For Overlay Textures](https://docs.automaticcss.com/textures-overlays#for-overlay-textures)
+- [Quirks & Workarounds](https://docs.automaticcss.com/textures-overlays#quirks--workarounds)
+
+Copyright © 2025 Digital Gravy. AutomaticCSS™ is a Trademark of Digital Gravy.

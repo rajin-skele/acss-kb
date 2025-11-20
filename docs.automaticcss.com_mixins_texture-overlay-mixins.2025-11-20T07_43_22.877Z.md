@@ -1,0 +1,138 @@
+[Skip to main content](https://docs.automaticcss.com/mixins/texture-overlay-mixins#__docusaurus_skipToContent_fallback)
+
+[![ACSS Logo](https://docs.automaticcss.com/img/acss-logo-dark.svg)\\
+**AutomaticCSS**](https://docs.automaticcss.com/) [Documentation](https://docs.automaticcss.com/accessibility/clickable-parent) [Purchase](https://automaticcss.com/pricing)
+
+[4.x](https://docs.automaticcss.com/mixins/texture-overlay-mixins)
+
+- [4.x](https://docs.automaticcss.com/mixins/texture-overlay-mixins)
+- [3.x](https://docs.automaticcss.com/3.0/mixins/texture-overlay-mixins)
+
+Search````
+
+- [Welcome](https://docs.automaticcss.com/)
+- [Getting Started](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Accessibility](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Backgrounds](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Borders & Dividers](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Builder Configuration](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Buttons & Links](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Cards](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Colors](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Columns](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Dimension](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Display & Visibility](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Elements](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Flexbox](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Forms](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Functions](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Fundamentals](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Grids](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Icons](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Layout](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Masks](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Mixins](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+  - [Clickable Parent](https://docs.automaticcss.com/mixins/clickable-parent)
+  - [Focus Parent](https://docs.automaticcss.com/mixins/focus-parent)
+  - [Card Container Mixin](https://docs.automaticcss.com/mixins/card-container-mixin)
+  - [Button Mixins](https://docs.automaticcss.com/mixins/button-mixins)
+  - [Auto Grid Mixin](https://docs.automaticcss.com/mixins/auto-grid-mixin)
+  - [Border Mixin](https://docs.automaticcss.com/mixins/border-mixin)
+  - [Breakpoint Mixins](https://docs.automaticcss.com/mixins/breakpoint-mixins)
+  - [Centering Mixin](https://docs.automaticcss.com/mixins/center-mixin)
+  - [Content Grid Mixin](https://docs.automaticcss.com/mixins/content-grid-mixin)
+  - [Gradient Fades](https://docs.automaticcss.com/mixins/gradient-fades)
+  - [Heading & Text Style Mixins](https://docs.automaticcss.com/mixins/heading-text-style-mixins)
+  - [Icon Mixin](https://docs.automaticcss.com/mixins/icon-mixin)
+  - [Line Clamp Utilities](https://docs.automaticcss.com/mixins/line-clamp-utilities)
+  - [Texture & Overlay Mixins](https://docs.automaticcss.com/mixins/texture-overlay-mixins)
+  - [What are Mixins?](https://docs.automaticcss.com/mixins/what-are-mixins)
+- [Overlays](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Position & Z-index](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Recipes](https://docs.automaticcss.com/recipes)
+
+- [Shadow & Filters](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Spacing](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Textures & Overlays](https://docs.automaticcss.com/textures-overlays)
+- [Typography](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+- [Workflow enhancements](https://docs.automaticcss.com/mixins/texture-overlay-mixins#)
+
+
+- [Home page](https://docs.automaticcss.com/)
+- Mixins
+- Texture & Overlay Mixins
+
+Version: 4.x
+
+On this page
+
+# Texture & Overlay Mixins
+
+**Note:** Functions and mixins are designed for use in the Custom SCSS area of the Automatic.css dashboard. They will not work in the builder inputs or builder CSS.
+
+Your custom [Textures & Overlays](https://docs.automaticcss.com/textures-overlays) are available as mixins, which makes it easy to assign them to BEM classes or global areas like the body tag.
+
+## Texture Mixin [​](https://docs.automaticcss.com/mixins/texture-overlay-mixins\#texture-mixin "Direct link to Texture Mixin")
+
+To apply your texture as a texture, use the `texture($number)` mixin. **As of right now, the mixins are only compatible with the numbered textures.** Even if you gave your texture a custom name, it can be referenced by its number without issue.
+
+```css
+body {
+    @include texture(1);
+}
+```
+
+Texture 1 will now be applied to the body tag of your site.
+
+## Texture-Overlay Mixin [​](https://docs.automaticcss.com/mixins/texture-overlay-mixins\#texture-overlay-mixin "Direct link to Texture-Overlay Mixin")
+
+![Enable Overlay Class on Textures](https://docs.automaticcss.com/assets/images/enable-overlay-class-becfaeab50ee2384851a1d98174132ee.webp)
+
+To apply your texture as an overlay, ensure that the “Enable Overlay Class” option is on and then use the `texture-overlay($number)` mixin.
+
+```css
+body {
+    @include texture-overlay(1);
+}
+```
+
+Your texture will now be applied to the body tag as an overlay using a pseudo element.
+
+Last updated on **Nov 17, 2025**
+
+[Previous\\
+\\
+Line Clamp Utilities](https://docs.automaticcss.com/mixins/line-clamp-utilities) [Next\\
+\\
+What are Mixins?](https://docs.automaticcss.com/mixins/what-are-mixins)
+
+- [Texture Mixin](https://docs.automaticcss.com/mixins/texture-overlay-mixins#texture-mixin)
+- [Texture-Overlay Mixin](https://docs.automaticcss.com/mixins/texture-overlay-mixins#texture-overlay-mixin)
+
+Copyright © 2025 Digital Gravy. AutomaticCSS™ is a Trademark of Digital Gravy.
